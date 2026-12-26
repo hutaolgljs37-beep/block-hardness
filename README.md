@@ -8,7 +8,7 @@
 | --- | --- |
 | 模组 ID | `block-hardness` |
 | 运行环境 | Fabric，客户端 + 服务端 |
-| 前置 | Fabric Loader ≥ 0.16.13、Fabric API、Java 21 |
+| 前置 | Fabric Loader ≥ 0.16.13、Fabric API、Java 21（最低 21，更高的 22/23/24/25 也能跑） |
 | 适用版本 | Minecraft 1.21.1 – 1.21.11（构建于 1.21.6） |
 | 许可证 | MIT |
 
@@ -48,7 +48,7 @@
 
 ## 反馈
 
-发现 bug 或有建议请开 issue：<https://github.com/hutaolgljs37-beep/carpet-glass/issues>
+发现 bug 或有建议请开 issue：<https://github.com/hutaolgljs37-beep/block-hardness/issues>
 
 ## 许可证
 
